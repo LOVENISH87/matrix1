@@ -6,6 +6,10 @@ function multiply(a, b) {
   return a * b;
 }
 
+function subS(a, b){
+  return a - b;
+}
+
 function getNodeVersionMessage() {
   return `Running tests using Node.js version: ${process.version}`;
 }
